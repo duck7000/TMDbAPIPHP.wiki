@@ -40,7 +40,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >           [voteCount] => 4698             int         total vote count
 >           [voteAverage] => 6.695          float       average vote rating
 >           [posterImgPath] =>              string      poster image path url
->           [productionCompanies] =>        Array()     spoken languages
+>           [productionCompanies] =>        Array()     production companies
 >               [0] => Array()
 >                   [id] => 7405            int         company Id
 >                   [name] => Dimension     string      company name
@@ -54,4 +54,4 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >               [0] => Array()
 >                   [iso3166] => US         string      iso 3166 country notation
 >                   [title] =>              string      alternative title name
->                   [type] =>               string      alternative title type like mis spelling
+>                   [type] =>               string      alternative title type like misspellings
