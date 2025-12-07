@@ -100,3 +100,11 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                       [imgPath] =>                    string      crew member profile img url
 >                       [creditId] =>                   string      crew member credit id
 >                       [job] => Director               string      crew member job description
+>           [watchProviders] =>                         Array()     all watchproviders per country
+>               [AE] => Array()     iso 3166 country code
+>                   [link] =>                           string      TMDb url with watchproviders
+>                       [buy] => Array()
+>                           [0] => Array()
+>                               [providerId] => 3       int         watch provider id
+>                               [providerName] =>       string      watch provider name like Google
+>                               [imgLogoPath] =>        string      watch provider logo img url
