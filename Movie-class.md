@@ -54,7 +54,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >               [0] => Array()
 >                   [iso3166] => US                     string      iso 3166 country notation
 >                   [title] =>                          string      alternative title name
->                   [type] =>                           string      alternative title type like misspellings
+>                   [type] =>                           string      alternative title type (misspellings)
 >           [images] =>                                 Array()     backdrop images
 >               [0] => Array()
 >                   [imgPath] => US                     string      backdrop image url
