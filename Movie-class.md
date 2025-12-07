@@ -46,3 +46,12 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                   [name] => Dimension     string      company name
 >                   [originCountry] => US   string      company origin country
 >                   [logoImgPath] =>        string      company logo image path url
+>           [productionCountries] =>        Array()     production countries
+>               [0] => Array()
+>                   [iso3166] => US         string      iso 3166 country notation
+>                   [name] => USA           string      full country name
+>           [alternativeTitles] =>          Array()     alternative title names
+>               [0] => Array()
+>                   [iso3166] => US         string      iso 3166 country notation
+>                   [title] =>              string      alternative title name
+>                   [type] =>               string      alternative title type like mis spelling
