@@ -6,15 +6,17 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Search();`<br>
-`$results = $tmdb->textSearch("$searchTerm");`
+`$tmdb = new \Imdb\Search();`
+
+### Calling textSearch
+`$results = $tmdb->textSearch("$searchTerm", $searchTypes);`
 
 ### Search parameters
 
 * $searchTerm: input search string including double quotes<br>
-* $searchTypes: input search type<br>
-$searchTypes default: "multi" (search within all supported types)<br>
-$searchTypes values:<br>
+* $searchTypes: input search type, if called without this parameter multi is used<br>
+* $searchTypes default: "multi" (search within all supported types)<br>
+* $searchTypes values:<br>
 >       tv
 >       movie
 >       person
