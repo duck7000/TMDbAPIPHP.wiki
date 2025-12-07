@@ -1,48 +1,48 @@
 ### Description of the working
-You can use this class to search on TMDb API<br>
-Search on specific types is also supported like movie or tv<br>
-$searchTypes default: "multi" (search within all types<br>
-Only $searchTerm is mandatory, other parameter is optional<br>
+You can use this class to get data from a specific movie on TMDb API<br>
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Search();`
+`$tmdb = new \Imdb\Movie("3021");`
 
-### Calling textSearch
-`$results = $tmdb->textSearch("$searchTerm", $searchTypes);`
-
-### Search parameters
-
-* $searchTerm: input search string including double quotes<br>
-* $searchTypes: input search type, if called without this parameter multi is used<br>
-* $searchTypes default: "multi" (search within all supported types)<br>
-* $searchTypes values:<br>
->       tv
->       movie
->       person
->       keyword
->       company
->       collection
->       multi
+### Calling fetchMovieData()
+`$results = $tmdb->fetchMovieData();`
 
 ### Results
 
-@return Title[] array of Titles<br>
-     array[]
->           ['id']                string      imdbid from the found title
->           ['originalName']      string      originalTitle from the found title
->           ['name']              string      title from the found title
->           ['date']              string      year or year span from the found title
->           ['type']              string      titleType from the found title
->           ['imgUrl']            string      image url from the found title
-
-### externalIdSearch // IMDb only!
-
-`$results = $tmdb->externalIdSearch("tt0450385");` // only tt and nm are supported
-
-### Results
-
-@return array or empty array() if not found<br>
-     array[]
->           ['id']                string      TMDb id from the found title
->           ['type']              string      titleType from the found title
+@return array<br>
+     array()
+>           ['id']                           string      TMDb id
+>           ['imdbId']                       string      IMDb id
+>           ['title']                        string      title
+>           ['originalTitle']                string      originalTitle
+>           ['overview']                     string      plotoutline
+>           ['originalLanguage']             string      original language
+>           ['releaseDate']                  string      release date 
+>           ['runtime']                      int         runtime in min
+>           ['tagline']                      string      tagline
+>           [originCountry] =>               Array()     original countries
+>               [0] => US
+>           [spokenLanguages] =>             Array()     spoken languages
+>               [0] => Array()
+>                   [iso639] => en
+>                   [name] => English
+>                   [englishName] => English
+>           [genre] =>                      Array()     genres 
+>               [0] => Array()
+>                   [id] => 27              int         genre Id
+>                   [name] => Horror        string      genre Name
+>           [status] => Released            string      like released or in_production
+>           [revenue] => 133000000          int         total amount of income
+>           [budget] => 25000000            int         total amount of budget
+>           [homepage] =>                   string      homepage url
+>           [popularity] => 4.5258          float       popularity rank
+>           [voteCount] => 4698             int         total vote count
+>           [voteAverage] => 6.695          float       average vote rating
+>           [posterImgPath] =>              string      poster image path url
+>           [productionCompanies] =>        Array()     spoken languages
+>               [0] => Array()
+>                   [id] => 7405            int         company Id
+>                   [name] => Dimension     string      company name
+>                   [originCountry] => US   string      company origin country
+>                   [logoImgPath] =>        string      company logo image path url
