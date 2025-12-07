@@ -12,7 +12,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 
 @return array<br>
      array()
->           ['id']                                       string      TMDb id
+>           ['id']                                       int         TMDb id
 >           ['imdbId']                                   string      IMDb id
 >           ['title']                                    string      title
 >           ['originalTitle']                            string      originalTitle
@@ -64,9 +64,30 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >           [videos] =>                                 Array()     video urls like trailer or featurette
 >               [Trailer] => Array()
 >                   [0] => Array()
->                       [tmdbVideoId] =>                string      TMDb video Id
+>                       [tmdbVideoId] =>                int         TMDb video Id
 >                       [name] => 1408                  string      video name
 >                       [key] => lmB3FUVQ_28            string      video id (like youtube id)
 >                       [site] => YouTube               string      video source website
 >                       [size] => 1080                  int         video size like 720 or 1080
 >                       [official] =>                   boolean     official video/trailer true or false
+>           [keywords] =>                               Array()     keywords
+>               [0] => Array()
+>                   [id] => 612                         int         keyword Id
+>                   [name] => Hotel                     string      keyword Name
+>           [recommendations] =>                        Array()     Recommended titles
+>               [0] => Array()
+>                   [id] => 16996                       int         TMDb id
+>                   [title] => 17 Again                 string      title name
+>                   [originalTitle] => 17 Again         string      original name
+>                   [releaseDate] => 2009-03-11         string      release date
+>                   [voteAverage] => 6.313              float       average vote count
+>                   [imgPath] =>                        string      poster image url
+>           [cast] =>                                   Array()     cast members
+>               [0] => Array()
+>                   [id] => 3036                        int         TMDb person id
+>                   [name] => John Cusack               string      cast name
+>                   [originalName] => John Cusack       string      cast original name
+>                   [imgPath] =>                        string      cast image url
+>                   [character] => Mike Enslin          string      cast character
+>                   [castId] => 19                      int         cast id
+>                   [creditId] =>                       string      cast credit id
