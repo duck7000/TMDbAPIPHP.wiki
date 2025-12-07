@@ -91,3 +91,12 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                   [character] => Mike Enslin          string      cast character
 >                   [castId] => 19                      int         cast id
 >                   [creditId] =>                       string      cast credit id
+>           [crew] =>                                   Array()     crew like directing, writing
+>               [Directing] => Array()
+>                   [0] => Array()
+>                       [id] => 29605                   int         TMDb person id
+>                       [name] => Mikael Håfström       string      crew member name
+>                       [originalName] =>               string      crew member original name
+>                       [imgPath] =>                    string      crew member profile img url
+>                       [creditId] =>                   string      crew member credit id
+>                       [job] => Director               string      crew member job description
