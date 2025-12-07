@@ -55,3 +55,9 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                   [iso3166] => US         string      iso 3166 country notation
 >                   [title] =>              string      alternative title name
 >                   [type] =>               string      alternative title type like misspellings
+>           [images] =>                     Array()     backdrop image url
+>               [0] => Array()
+>                   [imgPath] => US         string      backdrop image url
+>                   [height] =>             int         image height
+>                   [width] =>              int         image width
+>                   [aspectRatio] =>        float       string      image aspect ratio
