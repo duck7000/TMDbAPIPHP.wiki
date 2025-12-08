@@ -12,15 +12,15 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 
 @return array<br>
      array()
->           ['id']                                      int         TMDb id
->           ['imdbId']                                  string      IMDb id
->           ['name']                                    string      name
->           ['originalName']                            string      original name
->           ['overview']                                string      plotoutline
->           ['originalLanguage']                        string      original language
->           ['firstReleaseDate']                        string      first release date 
->           ['totalSeasons]                             int         total number of seasons
->           ['tagline']                                 string      tagline
+>           [id]                                       int         TMDb id
+>           [imdbId]                                   string      IMDb id
+>           [name]                                     string      name
+>           [originalName]                             string      original name
+>           [overview]                                 string      plotoutline
+>           [originalLanguage]                         string      original language
+>           [firstReleaseDate]                         string      first release date 
+>           [totalSeasons]                             int         total number of seasons
+>           [tagline]                                  string      tagline
 >           [originCountry] =>                          Array()     original countries
 >               [0] => US
 >           [createdBy] =>                              Array()     tv series created by 
