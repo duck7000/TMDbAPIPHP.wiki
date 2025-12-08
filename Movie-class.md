@@ -12,15 +12,15 @@ You can use this class to get data from a specific movie on TMDb API<br>
 
 @return array<br>
      array()
->           ['id']                                       int         TMDb id
->           ['imdbId']                                   string      IMDb id
->           ['title']                                    string      title
->           ['originalTitle']                            string      originalTitle
->           ['overview']                                 string      plotoutline
->           ['originalLanguage']                         string      original language
->           ['releaseDate']                              string      release date 
->           ['runtime']                                  int         runtime in min
->           ['tagline']                                  string      tagline
+>           [id]                                       int         TMDb id
+>           [imdbId]                                   string      IMDb id
+>           [title]                                    string      title
+>           [originalTitle]                            string      originalTitle
+>           [overview]                                 string      plotoutline
+>           [originalLanguage]                         string      original language
+>           [releaseDate]                              string      release date 
+>           [runtime]                                  int         runtime in min
+>           [tagline]                                  string      tagline
 >           [originCountry] =>                           Array()     original countries
 >               [0] => US
 >           [spokenLanguages] =>                         Array()     spoken languages
