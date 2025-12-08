@@ -2,3 +2,31 @@ Welcome to the TMDbAPIPHP wiki!
 
 Here you can find detailed info about every class and every method.<br>
 It includes detailed return arrays info to make output easy to understand
+
+### Classes and Methods
+
+Search For title, person, tv, keyword, company and collection
+```php
+$Tmdb = new \Tmdb\Search();
+$results = $Tmdb->textSearch("1408");
+```
+Search For externalId:
+```php
+$Tmdb = new \Tmdb\Search();
+$results = $Tmdb->externalIdSearch("tt0450385"); // tt and nm are supported
+```
+For Movie:
+```php
+$title = new \Imdb\Movie("3021");
+$results = $title->fetchMovieData();
+```
+For Person:
+```php
+$person = new \Imdb\Person("3036");
+$results = $person->fetchPersonData();
+```
+For Tv series:
+```php
+$tv = new \Imdb\Tv("66788");
+$results = $tv->fetchTvData();
+```
