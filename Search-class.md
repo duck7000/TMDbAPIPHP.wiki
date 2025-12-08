@@ -29,12 +29,12 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 @return Title[] array of Titles<br>
      array[]
->           ['id']                string      imdbid from the found title
->           ['originalName']      string      originalTitle from the found title
->           ['name']              string      title from the found title
->           ['date']              string      year or year span from the found title
->           ['type']              string      titleType from the found title
->           ['imgUrl']            string      image url from the found title
+>           [id]                string      imdbid from the found title
+>           [originalName]      string      originalTitle from the found title
+>           [name]              string      title from the found title
+>           [date]              string      year or year span from the found title
+>           [type]              string      titleType from the found title
+>           [imgUrl]            string      image url from the found title
 
 ### externalIdSearch // IMDb only!
 
@@ -44,5 +44,5 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 @return array or empty array() if not found<br>
      array[]
->           ['id']                string      TMDb id from the found title
->           ['type']              string      titleType from the found title
+>           [id]                string      TMDb id from the found title
+>           [type]              string      titleType from the found title
