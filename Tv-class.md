@@ -108,8 +108,8 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >                   [name] => Netflix                   string      network name
 >                   [imgLogoPath] =>                    string      network logo img url
 >           [seasonsEpisodes] =>                        Array()     seasons and episodes
->               [1] =>                                  Array()     starts at 1, reflects real season number
->                   [1] =>                              Array()     starts at 1, reflects real episode number
+>               [1] =>                                  Array()     starts at 1, reflects real se number
+>                   [1] =>                              Array()     starts at 1, reflects real ep number
 >                       [id] => 1199962                 int         episode id
 >                       [name] => Tape 1, Side A        string      episode name
 >                       [airdate] => 2017-03-31         string      episode air date
