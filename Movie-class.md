@@ -28,7 +28,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                   [iso639] => en
 >                   [name] => English
 >                   [englishName] => English
->           [genre] =>                                  Array()     genres 
+>           [genres] =>                                  Array()     genres 
 >               [0] => Array()
 >                   [id] => 27                          int         genre Id
 >                   [name] => Horror                    string      genre Name
