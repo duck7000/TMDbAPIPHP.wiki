@@ -8,7 +8,7 @@ You can use this class to get trending movie, tv or person on TMDb API<br>
 ### Calling trending()
 `$results = $tmdb->trending("movie", "week");`
 
-### trending() parameters
+### trending($type, $timeWindow) parameters
 
 * $type (string): input trending type: movie, tv, person, all (default: all)<br>
 * $timeWindow (string): input time window: day, week (default: week)<br>
