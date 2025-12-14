@@ -10,8 +10,8 @@ You can use this class to get trending movie, tv or person on TMDb API<br>
 
 ### trending() parameters
 
-* string $type: input trending type: movie, tv, person, all (default: all)<br>
-* string $timeWindow: input time window: day, week (default: week)<br>
+* $type (string): input trending type: movie, tv, person, all (default: all)<br>
+* $timeWindow (string): input time window: day, week (default: week)<br>
 
 ### Results
 
