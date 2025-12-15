@@ -8,22 +8,22 @@ You can use those classes to get popular, upcoming, etc. on TMDb API<br>
 
 `$tmdb = new \Imdb\MovieList();`<br>
 `$tmdb = new \Imdb\TvList();`<br>
-`$tmdb = new \Imdb\PersonList();`
+`$tmdb = new \Imdb\PersonList();`<br><br>
 
 ### Calling MovieList methods
 `$results = $tmdb->popular();`<br>
 `$results = $tmdb->upcoming();`<br>
 `$results = $tmdb->TopRated();`<br>
-`$results = $tmdb->nowPlaying();`
+`$results = $tmdb->nowPlaying();`<br><br>
 
 ### Calling TvList methods
 `$results = $tmdb->popular();`<br>
 `$results = $tmdb->topRated();`<br>
 `$results = $tmdb->onTheAir();`<br>
-`$results = $tmdb->airingToday();`
+`$results = $tmdb->airingToday();`<br><br>
 
 ### Calling PersonList methods
-`$results = $tmdb->popular();`
+`$results = $tmdb->popular();`<br><br>
 
 ### Results
 
