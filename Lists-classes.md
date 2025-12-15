@@ -36,5 +36,5 @@ You can use those classes to get popular, upcoming, etc. on TMDb API<br>
 >           [popularity]                                float       rank
 >           [voteCount]                                 int         Omitted in Person class 
 >           [voteAverage]                               float       Omitted in Person class
->           [knownFor]                                  string      Omitted in Movie and Tv class
+>           [knownFor]                                  array       Omitted in Movie and Tv class
 >           [posterImgUrl/profileImgUrl]                string      poster/profile img url
