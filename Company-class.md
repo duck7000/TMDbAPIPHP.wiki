@@ -11,7 +11,7 @@ You can use this class to get detailed info of a company based on a company Id<b
 
 ### fetchCompany($tmdbId) parameter
 
-* $tmdbId (string): input company Id (example found by Search class)<br>
+* $tmdbId (string|int): input company Id (example found by Search class)<br>
 
 ### Results
 
