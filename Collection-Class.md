@@ -9,9 +9,9 @@ You can use this class to get contents of a collection based on a collection Id<
 ### Calling fetchCollection($tmdbId)
 `$results = $tmdb->fetchCollection("10");`<br>
 
-### fetchCollection($tmdbId) parameters
+### fetchCollection($tmdbId) parameter
 
-* $tmdbId (string): input collection Id (example found by Search class)<br>
+* $tmdbId (string|int): input collection Id (example found by Search class)<br>
 
 ### Results
 
