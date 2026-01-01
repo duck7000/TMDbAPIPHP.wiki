@@ -11,16 +11,16 @@ You can use those classes to get popular, upcoming, etc. on TMDb API<br>
 `$tmdb = new \Imdb\PersonList();`<br><br>
 
 ### Calling MovieList methods
-`$results = $tmdb->popular();`<br>
-`$results = $tmdb->upcoming();`<br>
-`$results = $tmdb->TopRated();`<br>
-`$results = $tmdb->nowPlaying();`<br><br>
+`$results = $tmdb->popularMovie();`<br>
+`$results = $tmdb->upcomingMovie();`<br>
+`$results = $tmdb->TopRatedMovie();`<br>
+`$results = $tmdb->nowPlayingMovie();`<br><br>
 
 ### Calling TvList methods
-`$results = $tmdb->popular();`<br>
-`$results = $tmdb->topRated();`<br>
-`$results = $tmdb->onTheAir();`<br>
-`$results = $tmdb->airingToday();`<br><br>
+`$results = $tmdb->popularTv();`<br>
+`$results = $tmdb->topRatedTv();`<br>
+`$results = $tmdb->onTheAirTv();`<br>
+`$results = $tmdb->airingTodayTv();`<br><br>
 
 ### Calling PersonList methods
 `$results = $tmdb->popular();`<br><br>
