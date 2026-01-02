@@ -126,3 +126,8 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >                               [providerId] => 3       int         watch provider id
 >                               [providerName] =>       string      watch provider name like Google
 >                               [imgLogoPath] =>        string      watch provider logo img url
+>           [reviews] =>                                Array()     Reviews written by users
+>               [0] => Array()
+>                   [id] => 58c21af2c3a36842de002d50    string      Review id?
+>                   [author] => John Chard              string      review author
+>                   [content] => Dolphin Sandwich.      string      review content
