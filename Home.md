@@ -1,7 +1,10 @@
 Welcome to the TMDbAPIPHP wiki!
 
 Here you can find detailed info about every class and every method.<br>
-It includes detailed return arrays info to make output easy to understand
+It includes detailed return arrays info to make output easy to understand<br>
+Be aware for this to work you need a bearer token from tmdb API (not api key!)
+So you have to make an TMDb account to get bearer token<br>
+
 
 ### Main Classes and Methods
 
