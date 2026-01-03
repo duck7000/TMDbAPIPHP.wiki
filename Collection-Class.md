@@ -1,6 +1,5 @@
 ### Description of the working
 You can use this class to get contents of a collection based on a collection Id<br>
-@Note: results are cached (if useCache is enabled in config)
 
 ### Calling the class
 
