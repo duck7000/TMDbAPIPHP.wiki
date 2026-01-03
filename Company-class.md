@@ -1,6 +1,5 @@
 ### Description of the working
 You can use this class to get detailed info of a company based on a company Id<br>
-@Note: results are cached (if useCache is enabled in config)
 
 ### Calling the class
 
