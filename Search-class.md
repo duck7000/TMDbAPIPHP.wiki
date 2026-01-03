@@ -3,6 +3,7 @@ You can use this class to search on TMDb API<br>
 Search on specific types is also supported like movie or tv<br>
 $searchTypes default: "multi" (search within all types<br>
 Only $searchTerm is mandatory, other parameter is optional<br>
+@Note Results are NOT cached
 
 ### Calling the class
 
