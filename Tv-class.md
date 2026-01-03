@@ -1,5 +1,6 @@
 ### Description of the working
 You can use this class to get data from a specific tv serie on TMDb API<br>
+@Note results are cached (if useCache is enabled in config)
 
 ### Calling the class
 
