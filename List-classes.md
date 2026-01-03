@@ -1,6 +1,6 @@
 ### Description of the working
 You can use those classes to get popular, upcoming, etc. on TMDb API<br>
-@Note: results are cached (if useCache is enabled in config)
+@Note: results are cached (if useCache is enabled in config)<br>
 @Note: All methods don't use any parameters<br>
 @Note: All methods have the same output array (see results for exceptions)
 
