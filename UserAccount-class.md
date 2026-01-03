@@ -1,7 +1,7 @@
 ### Description of the working
 You can use this class to get info on your user account methods on TMDb API<br>
 favorite, rated, watchlist or details<br>
-@Note: results are not cached<br>
+@Note: results are cached (if useCache is enabled in config)<br>
 @Note: All methods don't use any parameters<br>
 @Note: All methods have the same output array (see output array for exceptions)
 
