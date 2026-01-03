@@ -1,6 +1,6 @@
 ### Description of the working
 You can use this class to get trending movie, tv or person on TMDb API<br>
-@Note: results are not cached
+@Note: results are cached (if useCache is enabled in config)
 
 ### Calling the class
 
