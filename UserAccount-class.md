@@ -26,10 +26,10 @@ Difference in output for movie or tv
      array()
 >           [id]                           int         TMDb id
 >           [name/title]                   string      name/title
->           [username]                     string      name/title                   (only for details()
->           [originalName/originalTitle]   string      original name/title          (omitted for details())
->           [releaseDate/firstAirDate]     string      release date/ first air date (omitted for details())
->           [popularity]                   float       rank                         (omitted for details())
->           [voteCount]                    int         vote count                   (omitted for details())
->           [voteAverage]                  float       vote average                 (omitted for details())
->           [posterImgUrl]                 string      poster img url               (omitted for details())
+>           [username]                     string      name/title                   (only included for details)
+>           [originalName/originalTitle]   string      original name/title          (omitted for details)
+>           [releaseDate/firstAirDate]     string      release date/ first air date (omitted for details)
+>           [popularity]                   float       rank                         (omitted for details)
+>           [voteCount]                    int         vote count                   (omitted for details)
+>           [voteAverage]                  float       vote average                 (omitted for details)
+>           [posterImgUrl]                 string      poster img url               (omitted for details)
