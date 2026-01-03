@@ -11,13 +11,13 @@ favorite, rated, watchlist or details<br>
 `$tmdb = new \Imdb\UserAccount($id);`<br><br>
 
 ### Calling UserAccount methods:
-`$results = $tmdb->details();`        (details of your account)<br>
-`$results = $tmdb->favoriteMovie();`  (favorite movie list)<br>
-`$results = $tmdb->favoriteTv();`     (favorite tv show list)<br>
-`$results = $tmdb->ratedMovie();`     (rated movies list)<br>
-`$results = $tmdb->ratedTv();`        (rated tv show list)<br>
-`$results = $tmdb->watchlistMovie();` (watchlist movies)<br>
-`$results = $tmdb->watchlistTv();`    (watchlist tv shows)<br><br>
+`$results = $tmdb->details();         (details of your account)`<br>
+`$results = $tmdb->favoriteMovie();   (favorite movie list)`<br>
+`$results = $tmdb->favoriteTv();      (favorite tv show list)`<br>
+`$results = $tmdb->ratedMovie();      (rated movies list)`<br>
+`$results = $tmdb->ratedTv();         (rated tv show list)`<br>
+`$results = $tmdb->watchlistMovie();  (watchlist movies)`<br>
+`$results = $tmdb->watchlistTv();     (watchlist tv shows)`<br><br>
 
 ### Results
 Difference in output for movie or tv
