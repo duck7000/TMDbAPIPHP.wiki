@@ -41,7 +41,7 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 Basically this method is to translate imdbd id to tmdbid<br>
 **@Note** Only IMDB **tt** and **nm** are supported!<br><br>
-@param string $externalId imdbid like "tt0450385"
+* @param string $externalId imdbid like "tt0450385"
 
 `$results = $tmdb->externalIdSearch("tt0450385");`
 
