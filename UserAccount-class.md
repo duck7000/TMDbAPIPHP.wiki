@@ -1,8 +1,8 @@
 ### Description of the working
 You can use this class to get info on your user account methods on TMDb API<br>
-favorite, rated, watchlist or details<br>
+favorite, lists, rated, watchlist or details<br>
 @Note: All methods don't use any parameters<br>
-@Note: All methods have the same output array (see output array for exceptions)
+@Note: All methods have the same output array (see output arrays for exceptions)
 
 ### Calling the class
 
@@ -11,6 +11,7 @@ favorite, rated, watchlist or details<br>
 
 ### Calling UserAccount methods:
 `$results = $tmdb->details();         (details of your account)`<br>
+`$results = $tmdb->lists();           (list of custom list of your account)`<br>
 `$results = $tmdb->favoriteMovie();   (favorite movie list)`<br>
 `$results = $tmdb->favoriteTv();      (favorite tv show list)`<br>
 `$results = $tmdb->ratedMovie();      (rated movies list)`<br>
@@ -32,3 +33,14 @@ Difference in output for movie or tv
 >           [voteCount]                    int         vote count                   (omitted for details)
 >           [voteAverage]                  float       vote average                 (omitted for details)
 >           [posterImgUrl]                 string      poster img url               (omitted for details)
+
+### Results for lists()
+@return array[]<br>
+     array()
+>           [id]              int         list id
+>           [name]            string      list name
+>           [description]     string      list description
+>           [favoriteCount]   int         list favorite count
+>           [itemCount]       int         list item count
+>           [listType]        string      list type movie, tv
+>           [posterImgUrl]    string      poster img url
