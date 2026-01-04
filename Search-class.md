@@ -37,10 +37,13 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 >           [type]              string      titleType from the found title
 >           [imgUrl]            string      image url from the found title
 
-### externalIdSearch // IMDb only!<br>
-Basically this method is to translate imdbd id to tmdbid
+### externalIdSearch<br><br>
 
-`$results = $tmdb->externalIdSearch("tt0450385");` // only tt and nm are supported
+Basically this method is to translate imdbd id to tmdbid<br>
+**@Note** Only IMDB **tt** and **nm** are supported!<br><br>
+@param string $externalId imdbid like "tt0450385"
+
+`$results = $tmdb->externalIdSearch("tt0450385");`
 
 ### Results
 
