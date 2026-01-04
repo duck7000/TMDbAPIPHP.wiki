@@ -1,11 +1,9 @@
 Welcome to the TMDbAPIPHP wiki!
 
-Here you can find detailed info about every class and every method.<br>
-It includes detailed return arrays info to make output easy to understand<br>
-Be aware for this to work you need a bearer token from tmdb API (not api key!)<br>
-So you have to make an TMDb account to get bearer token<br>
-@Note Results from all methods (except Search Class) are cached<br>
-If useCache and storeCache are enabled in config
+Here you can find info about every class and every method.<br>
+It includes details about return arrays to make output easy to understand<br><br>
+**@Note** For this to work you need a bearer token from tmdb API (not api key!) so you have to make an TMDb account to get bearer token<br>
+**@Note** Results from all methods (except Search Class) are cached and if useCache and storeCache are enabled in config.<br><br>
 
 
 ### Main Classes and Methods
