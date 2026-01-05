@@ -16,7 +16,7 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 * $searchTerm   string input search string including double quotes<br>
 * $searchTypes  string input search type, if called without this parameter multi is used<br>
-*                      default: "multi" (search within all supported types)<br>
+                default: "multi" (search within all supported types)<br>
 * $includeAdult bool default: true, include adult results or not<br>
 * $searchTypes values:<br>
 >       tv
