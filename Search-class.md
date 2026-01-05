@@ -10,13 +10,14 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 `$tmdb = new \Imdb\Search();`
 
 ### Calling textSearch
-`$results = $tmdb->textSearch("$searchTerm", $searchTypes);`
+`$results = $tmdb->textSearch("$searchTerm", $searchTypes, $includeAdult);`
 
 ### Search parameters
 
-* $searchTerm: input search string including double quotes<br>
-* $searchTypes: input search type, if called without this parameter multi is used<br>
-* $searchTypes default: "multi" (search within all supported types)<br>
+* $searchTerm   string input search string including double quotes<br>
+* $searchTypes  string input search type, if called without this parameter multi is used<br>
+*                      default: "multi" (search within all supported types)<br>
+* $includeAdult bool default: true, include adult results or not<br>
 * $searchTypes values:<br>
 >       tv
 >       movie
@@ -35,6 +36,7 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 >           [name]              string      title from the found title
 >           [date]              string      year or year span from the found title
 >           [type]              string      titleType from the found title
+>           [adult]             bool        include adult: true or false
 >           [imgUrl]            string      image url from the found title
 
 ### externalIdSearch<br><br>
