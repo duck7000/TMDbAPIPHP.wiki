@@ -39,13 +39,13 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 >           [adult]             bool        include adult: true or false
 >           [imgUrl]            string      image url from the found title
 
-### externalIdSearch<br><br>
+### imdbToTmdb<br><br>
 
 Basically this method is to translate imdbd id to tmdbid<br>
 **@Note** Only IMDB **tt** and **nm** are supported!<br><br>
 * @param string $externalId imdbid like "tt0450385"
 
-`$results = $tmdb->externalIdSearch("tt0450385");`
+`$results = $tmdb->imdbToTmdb("tt0450385");`
 
 ### Results
 
