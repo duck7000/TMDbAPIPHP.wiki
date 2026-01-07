@@ -1,5 +1,5 @@
 ### Description of the working
-**This class is meant as a internal class to fetch watch providers for Tv and Movie class**<br>
+**This class is meant as an internal class to fetch watch providers for Tv and Movie class**<br>
 It is possible to use it on its own if you provide id and $type<br>
 
 ### Calling the class
