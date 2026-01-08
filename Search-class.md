@@ -41,7 +41,7 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 ### imdbToTmdb<br><br>
 
-Convert imdbd id to tmdbid<br>
+Convert imdbdId to tmdbId<br>
 **@Note** Only IMDB **tt** and **nm** are supported!<br><br>
 * @param string $imdbId imdbid like "tt0450385"
 
