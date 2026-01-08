@@ -13,10 +13,10 @@ Search For title, person, tv, keyword, company and collection
 $Tmdb = new \Tmdb\Search();
 $results = $Tmdb->textSearch("1408");
 ```
-Search For externalId:
+Search For imdbToTmdb:
 ```php
 $Tmdb = new \Tmdb\Search();
-$results = $Tmdb->externalIdSearch("tt0450385"); // tt and nm are supported
+$results = $Tmdb->imdbToTmdb("tt0450385"); // tt and nm are supported
 ```
 For Movie:
 ```php
