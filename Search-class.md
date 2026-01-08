@@ -41,15 +41,12 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 ### imdbToTmdb<br><br>
 
-Basically this method is to translate imdbd id to tmdbid<br>
+Convert imdbd id to tmdbid<br>
 **@Note** Only IMDB **tt** and **nm** are supported!<br><br>
-* @param string $externalId imdbid like "tt0450385"
+* @param string $imdbId imdbid like "tt0450385"
 
-`$results = $tmdb->imdbToTmdb("tt0450385");`
+`$results = $tmdb->imdbToTmdb($imdbId);`
 
 ### Results
 
-@return array or empty array() if not found<br>
-     array[]
->           [id]                string      TMDb id from the found title
->           [type]              string      titleType from the found title
+@return int|false int if found, false otherwise
