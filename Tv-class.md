@@ -1,3 +1,5 @@
+# **@note Currently there is a bug in fetching seasons/episodes when there are more than 20 seasons!**
+
 ### Description of the working
 You can use this class to get data from a specific tv serie on TMDb API<br>
 
