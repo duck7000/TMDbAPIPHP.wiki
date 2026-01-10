@@ -18,8 +18,10 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >           [originalName]                             string      original name
 >           [overview]                                 string      plotoutline
 >           [originalLanguage]                         string      original language
->           [firstReleaseDate]                         string      first release date 
+>           [firstAirDate]                             string      first release date
+>           [lastAirDate]                              string      first release date 
 >           [totalSeasons]                             int         total number of seasons
+>           [totalEpisodes]                            int         total number of episodes
 >           [tagline]                                  string      tagline
 >           [originCountry] =>                          Array()     original countries
 >               [0] => US
@@ -36,6 +38,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >               [0] => Array()
 >                   [id] => 27                          int         genre Id
 >                   [name] => Horror                    string      genre Name
+>           [type] => Scripted                          string      like scripted
 >           [status] => Ended                           string      like released or in_production
 >           [inProduction] =>                           boolean     true if is in production
 >           [homepage] =>                               string      homepage url
@@ -107,6 +110,16 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >                   [id] => 213                         int         network Id
 >                   [name] => Netflix                   string      network name
 >                   [imgLogoPath] =>                    string      network logo img url
+>           [seasons] => Array()
+>               [1] =>                                  Array()     starts at 1, reflects real se number
+>                   [id] => 77814                       int         season Id
+>                   [name] => Season 1                  string      season name
+>                   [overview] =>                       string      season overview
+>                   [airdate] => 2017-03-31             string      season air date
+>                   [seasonNumber] => 1                 int         season number
+>                   [episodeCount] => 13                int         episode count for this season
+>                   [voteAverage] => 7.8                float       season average votes
+>                   [posterImgPath] =>                  string      season poster img url
 >           [seasonsEpisodes] =>                        Array()     seasons and episodes
 >               [1] =>                                  Array()     starts at 1, reflects real se number
 >                   [1] =>                              Array()     starts at 1, reflects real ep number
