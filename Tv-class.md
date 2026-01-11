@@ -45,6 +45,11 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >           [popularity] => 4.5258                      float       popularity rank
 >           [voteCount] => 4698                         int         total vote count
 >           [voteAverage] => 6.695                      float       average vote rating
+>           [contentRatings] =>                         Array()     content ratings of tv show
+>               [0] => Array()
+>                   [iso3166] => DE                     string      iso 3166 country code
+>                   [rating] => 16                      string      rating value
+>                   [descriptors] =>                    Array       descriptions about this rating
 >           [posterImgPath] =>                          string      poster image path url
 >           [productionCompanies] =>                    Array()     production companies
 >               [0] => Array()
