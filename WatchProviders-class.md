@@ -8,6 +8,11 @@ fetch watch providers for Tv and Movies on its own if you provide id and $type<b
 ### Calling method:
 `$results = $tmdb->fetchWatchProviders($id, $type);`<br><br>
 
+### Search parameters
+
+* $id   int|string input id of tv or movie<br>
+* $type  string input media type, tv or movie is supported<br>
+
 ### Results
 
 @return array<br>
