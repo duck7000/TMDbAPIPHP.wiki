@@ -12,29 +12,29 @@ You can use this class to get data from a specific movie on TMDb API<br>
 
 @return array<br>
      array()
->           [id]                                       int         TMDb id
->           [imdbId]                                   string      IMDb id
->           [title]                                    string      title
->           [originalTitle]                            string      originalTitle
->           [overview]                                 string      plotoutline
->           [originalLanguage]                         string      original language
->           [releaseDate]                              string      release date
->           [releaseDates] =>                          Array       release dates (incl certifications)
+>           [id]                                        int         TMDb id
+>           [imdbId]                                    string      IMDb id
+>           [title]                                     string      title
+>           [originalTitle]                             string      originalTitle
+>           [overview]                                  string      plotoutline
+>           [originalLanguage]                          string      original language
+>           [releaseDate]                               string      release date
+>           [releaseDates] =>                           Array       release dates (incl certifications)
 >               [0] => Array()
->                   [iso3166] => AR                    string      iso 3166_1 country code
->                   [releaseDates] =>                  Array       release dates info
+>                   [iso3166] => AR                     string      iso 3166_1 country code
+>                   [releaseDates] =>                   Array       release dates info
 >                       [0] => Array()
->                           [certification] => 13      string      certification
->                           [note] =>                  string      notes
->                           [type] => Theatrical       string      release type like theatrical
->                           [releaseDate] =>           string      release date (2007-01-14)
->                           [descriptors] =>           Array       descriptors? (always empty, no idea)
->                           [iso639] =>                string      iso 639_1 language code
->           [runtime]                                  int         runtime in min
->           [tagline]                                  string      tagline
->           [originCountry] =>                         Array       original countries
+>                           [certification] => 13       string      certification
+>                           [note] =>                   string      notes
+>                           [type] => Theatrical        string      release type like theatrical
+>                           [releaseDate] =>            string      release date (2007-01-14)
+>                           [descriptors] =>            Array       descriptors? (always empty, no idea)
+>                           [iso639] =>                 string      iso 639_1 language code
+>           [runtime]                                   int         runtime in min
+>           [tagline]                                   string      tagline
+>           [originCountry] =>                          Array       original countries
 >               [0] => US
->           [spokenLanguages] =>                       Array       spoken languages
+>           [spokenLanguages] =>                        Array       spoken languages
 >               [0] => Array()
 >                   [iso639] => en
 >                   [name] => English
