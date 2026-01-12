@@ -14,6 +14,8 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
      array()
 >           [id]                                        int         TMDb id
 >           [imdbId]                                    string      IMDb id
+>           [wikidataId]                                string      wikidata id
+>           [tvdbId]                                    string      tvdb id
 >           [name]                                      string      name
 >           [originalName]                              string      original name
 >           [overview]                                  string      plotoutline
