@@ -40,6 +40,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >                   [name] => Horror                    string      genre Name
 >           [type] => Scripted                          string      like scripted
 >           [status] => Ended                           string      like released or in_production
+>           [adult] => true                             bool        adult content
 >           [inProduction] =>                           boolean     true if is in production
 >           [homepage] =>                               string      homepage url
 >           [popularity] => 4.5258                      float       popularity rank
