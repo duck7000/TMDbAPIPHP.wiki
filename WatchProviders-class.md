@@ -1,5 +1,6 @@
 ### Description of the working
-fetch watch providers for Tv and Movies on its own if you provide id and $type<br>
+fetch watch providers for Tv and Movies if you provide id and $type<br>
+It is a standalone class and is not used in other classes
 
 ### Calling the class
 
@@ -10,8 +11,8 @@ fetch watch providers for Tv and Movies on its own if you provide id and $type<b
 
 ### Search parameters
 
-* $id   int|string input id of tv or movie<br>
-* $type  string input media type, tv or movie is supported<br>
+* $id   int|string input tv or movie id<br>
+* $type  string input media type, "tv" or "movie" is supported<br>
 
 ### Results
 
