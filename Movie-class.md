@@ -44,6 +44,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                   [id] => 27                          int         genre Id
 >                   [name] => Horror                    string      genre Name
 >           [status] => Released                        string      like released or in_production
+>           [adult] => true                             bool        adult content
 >           [revenue] => 133000000                      int         total amount of income
 >           [budget] => 25000000                        int         total amount of budget
 >           [homepage] =>                               string      homepage url
