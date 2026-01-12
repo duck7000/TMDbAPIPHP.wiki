@@ -14,6 +14,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
      array()
 >           [id]                                        int         TMDb id
 >           [imdbId]                                    string      IMDb id
+>           [wikidataId]                                string      wikidata id
 >           [title]                                     string      title
 >           [originalTitle]                             string      originalTitle
 >           [overview]                                  string      plotoutline
