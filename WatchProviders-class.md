@@ -18,8 +18,8 @@ It is a standalone class and is not used in other classes
 
 @return array<br>
      array()
->           [watchProviders] =>                         Array()     all watchproviders per country
->               [AE] => Array()     iso 3166 country code
+>           [watchProviders] =>                         Array       all watchproviders per country
+>               [AE] =>                                 Array       iso 3166 country code
 >                   [link] =>                           string      TMDb url with watchproviders
 >                       [buy] => Array()
 >                           [0] => Array()
