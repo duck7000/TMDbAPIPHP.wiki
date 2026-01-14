@@ -14,6 +14,7 @@ You can use this class to get data from a specific person on TMDb API<br>
      array()
 >           [id]                                        int         TMDb id
 >           [imdbId]                                    string      IMDb id
+>           [wikidataId]                                string      wikidata id
 >           [name]                                      string      name
 >           [adult] => true                             bool        adult person/content
 >           [originalName]                              string      original name
