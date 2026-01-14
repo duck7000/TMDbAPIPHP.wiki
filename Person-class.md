@@ -15,6 +15,7 @@ You can use this class to get data from a specific person on TMDb API<br>
 >           [id]                                        int         TMDb id
 >           [imdbId]                                    string      IMDb id
 >           [name]                                      string      name
+>           [adult] => true                             bool        adult person/content
 >           [originalName]                              string      original name
 >           [gender]                                    string      gender like male, female non-binair
 >           [biography]                                 string      biography description
