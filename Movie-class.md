@@ -104,6 +104,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                   [character] => Mike Enslin          string      cast character
 >                   [castId] => 19                      int         cast id
 >                   [creditId] =>                       string      cast credit id
+>                   [order] =>                          int         cast order of appearance/importance?
 >           [crew] =>                                   Array       crew like directing, writing
 >               [Directing] => Array()
 >                   [0] => Array()
