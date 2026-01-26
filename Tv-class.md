@@ -104,6 +104,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >                   [imgPath] =>                        string      cast image url
 >                   [character] => Mike Enslin          string      cast character
 >                   [creditId] =>                       string      cast credit id
+>                   [order] =>                          int         cast order of appearance/importance?
 >           [crew] =>                                   Array()     crew like directing, writing
 >               [Directing] => Array()
 >                   [0] => Array()
