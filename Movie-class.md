@@ -74,7 +74,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >                       [imgPath] => US                 string      image url
 >                       [height] =>                     int         image height
 >                       [width] =>                      int         image width
->                       [aspectRatio] =>                float       string      image aspect ratio
+>                       [aspectRatio] =>                float       image aspect ratio
 >           [videos] =>                                 Array       video urls like trailer or featurette
 >               [Trailer] => Array()
 >                   [0] => Array()
