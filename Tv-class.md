@@ -113,8 +113,11 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >                       [name] => Mikael Håfström       string      crew member name
 >                       [originalName] =>               string      crew member original name
 >                       [imgPath] =>                    string      crew member profile img url
->                       [creditId] =>                   string      crew member credit id
->                       [job] => Director               string      crew member job description
+>                       [jobs] =>                       Array()     crew member jobs
+>                           [0] => Array
+>                               [job] => Stunts         string      crew member job
+>                               [creditId] =>           string      crew member creditId
+>                               [episodeCount] => 1     int         crew member episode count
 >           [networks] => Array()
 >               [0] => Array()
 >                   [id] => 213                         int         network Id
