@@ -107,7 +107,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >                   [creditId] =>                       string      cast credit id
 >                   [order] =>                          int         cast order of appearance/importance?
 >           [crew] =>                                   Array()     crew like directing, writing
->               [Directing] => Array()
+>               [directing] => Array()
 >                   [0] => Array()
 >                       [id] => 29605                   int         TMDb person id
 >                       [name] => Mikael Håfström       string      crew member name
