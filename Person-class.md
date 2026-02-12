@@ -40,7 +40,7 @@ You can use this class to get data from a specific person on TMDb API<br>
 >                   [releaseDate] =>                    string      cast credit release date
 >                   [mediaType] =>                      string      cast credit media type
 >           [crew] =>                                   Array()     crew like directing, writing
->               [Directing] => Array()
+>               [directing] =>                          Array()     indexed by department camelCase
 >                   [0] => Array()
 >                       [id] => 29605                   int         TMDb title id
 >                       [title] =>                      string      crew credit title
