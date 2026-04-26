@@ -7,7 +7,7 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Search();`
+`$tmdb = new \Tmdb\Search();`
 
 ### Calling textSearch
 `$results = $tmdb->textSearch("$searchTerm", $searchTypes, $includeAdult);`
