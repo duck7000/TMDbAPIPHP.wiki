@@ -3,7 +3,7 @@ You can use this class to get detailed info of a company based on a company Id<b
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Company();`
+`$tmdb = new \Tmdb\Company();`
 
 ### Calling fetchCompany($tmdbId)
 `$results = $tmdb->fetchCompany("1");`<br>
