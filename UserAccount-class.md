@@ -7,7 +7,7 @@ favorite, lists, rated, watchlist or details<br>
 ### Calling the class
 
 `@param $id int|string your user account id (see wiki page to get it)`<br>
-`$tmdb = new \Imdb\UserAccount($id);`<br><br>
+`$tmdb = new \Tmdb\UserAccount($id);`<br><br>
 
 ### Calling UserAccount methods:
 `$results = $tmdb->details();         (details of your account)`<br>
