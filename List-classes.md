@@ -5,9 +5,9 @@ You can use those classes to get popular, upcoming, etc. on TMDb API<br>
 
 ### Calling the classes
 
-`$tmdb = new \Imdb\MovieList();`<br>
-`$tmdb = new \Imdb\TvList();`<br>
-`$tmdb = new \Imdb\PersonList();`<br><br>
+`$tmdb = new \Tmdb\MovieList();`<br>
+`$tmdb = new \Tmdb\TvList();`<br>
+`$tmdb = new \Tmdb\PersonList();`<br><br>
 
 ### Calling MovieList methods
 `$results = $tmdb->popularMovie();`<br>
