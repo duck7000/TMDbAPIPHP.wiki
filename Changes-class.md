@@ -6,7 +6,7 @@ The id's itself are NOT changed, only the data connected to it<br>
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Changes();`<br><br>
+`$tmdb = new \Tmdb\Changes();`<br><br>
 
 ### Calling UserAccount methods:
 `$results = $tmdb->fetchMovieChanges();`<br>
