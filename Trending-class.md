@@ -3,7 +3,7 @@ You can use this class to get trending movie, tv or person on TMDb API<br>
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Trending();`
+`$tmdb = new \Tmdb\Trending();`
 
 ### Calling trending()
 `$results = $tmdb->trending("movie", "week");`<br>
