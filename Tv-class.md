@@ -3,7 +3,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Tv("66788");`
+`$tmdb = new \Tmdb\Tv("66788");`
 
 ### Calling fetchTvData()
 `$results = $tmdb->fetchTvData();`
