@@ -3,7 +3,7 @@ You can use this class to get contents of a collection based on a collection Id<
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Collection();`
+`$tmdb = new \Tmdb\Collection();`
 
 ### Calling fetchCollection($tmdbId)
 `$results = $tmdb->fetchCollection("10");`<br>
