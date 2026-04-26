@@ -3,7 +3,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 
 ### Calling the class
 
-`$tmdb = new \Imdb\Movie("3021");`
+`$tmdb = new \Tmdb\Movie("3021");`
 
 ### Calling fetchMovieData()
 `$results = $tmdb->fetchMovieData();`
