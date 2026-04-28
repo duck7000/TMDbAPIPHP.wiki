@@ -42,7 +42,8 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 ### imdbToTmdb<br><br>
 
 Convert imdbdId to tmdbId<br>
-**@Note** Only IMDB **tt** and **nm** are supported!<br><br>
+**@Note** Only IMDB **tt** and **nm** are supported!<br>
+**@Note** results are cached!<br><br>
 * @param string $imdbId imdbid like "tt0450385"
 
 `$results = $tmdb->imdbToTmdb($imdbId);`
