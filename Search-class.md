@@ -34,7 +34,7 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 >           [id]                string      imdbid from the found title
 >           [originalName]      string      originalTitle from the found title
 >           [name]              string      title from the found title
->           [date]              string      year or year span from the found title
+>           [date]              string      title date (ommited for person!)
 >           [type]              string      titleType from the found title
 >           [adult]             bool        include adult: true or false
 >           [imgUrl]            string      image url from the found title
