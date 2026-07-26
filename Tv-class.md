@@ -26,7 +26,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >           [totalEpisodes]                             int         total number of episodes
 >           [tagline]                                   string      tagline
 >           [originCountry] =>                          Array()     original countries
->               [0] => US
+>               [0] => United States                    string      country name instead of iso code
 >           [createdBy] =>                              Array()     tv series created by 
 >               [0] => Array()
 >                   [id] => 1636709                     int         creator person Id
@@ -51,6 +51,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >           [contentRatings] =>                         Array()     content ratings of tv show
 >               [0] => Array()
 >                   [iso3166] => DE                     string      iso 3166 country code
+>                   [countryName] => Germany            string      country name
 >                   [rating] => 16                      string      rating value
 >                   [descriptors] =>                    Array       descriptions about this rating
 >           [posterImgPath] =>                          string      poster image path url
@@ -67,6 +68,7 @@ You can use this class to get data from a specific tv serie on TMDb API<br>
 >           [alternativeTitles] =>                      Array()     alternative title names
 >               [0] => Array()
 >                   [iso3166] => US                     string      iso 3166 country notation
+>                   [countryName] => Germany            string      country name
 >                   [title] =>                          string      alternative title name
 >                   [type] =>                           string      alternative title type (misspellings)
 >           [images] =>                                 Array()     images
