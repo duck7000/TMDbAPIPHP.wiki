@@ -23,6 +23,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >           [releaseDates] =>                           Array       release dates (incl certifications)
 >               [0] => Array()
 >                   [iso3166] => AR                     string      iso 3166_1 country code
+>                   [countryName] => Germany            string      country name
 >                   [releaseDates] =>                   Array       release dates info
 >                       [0] => Array()
 >                           [certification] => 13       string      certification
@@ -34,7 +35,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >           [runtime]                                   int         runtime in min
 >           [tagline]                                   string      tagline
 >           [originCountry] =>                          Array       original countries
->               [0] => US
+>               [0] => United States                    string      country name
 >           [spokenLanguages] =>                        Array       spoken languages
 >               [0] => Array()
 >                   [iso639] => en
@@ -66,6 +67,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >           [alternativeTitles] =>                      Array       alternative title names
 >               [0] => Array()
 >                   [iso3166] => US                     string      iso 3166 country notation
+>                   [countryName] => Germany            string      country name
 >                   [title] =>                          string      alternative title name
 >                   [type] =>                           string      alternative title type (misspellings)
 >           [images] =>                                 Array       images
