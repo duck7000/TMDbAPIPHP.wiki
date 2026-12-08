@@ -3,15 +3,14 @@ You can use this class to get data from a specific person on TMDb API<br>
 
 ### Calling the class
 
-`$tmdb = new \Tmdb\Person("3036");`
+`$tmdb = new \Tmdb\Person(3036);`
 
 ### Calling fetchPersonData()
 `$results = $tmdb->fetchPersonData();`
 
 ### Results
 
-@return array<br>
-     array()
+@return array
 >           [id]                                        int         TMDb id
 >           [imdbId]                                    string      IMDb id
 >           [wikidataId]                                string      wikidata id
