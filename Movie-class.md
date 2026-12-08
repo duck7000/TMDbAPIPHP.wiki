@@ -2,8 +2,8 @@
 You can use this class to get data from a specific movie on TMDb API<br>
 
 ### Calling the class
-
-`$tmdb = new \Tmdb\Movie("3021");`
+* @note id is always int
+`$tmdb = new \Tmdb\Movie(3021);`
 
 ### Calling fetchMovieData()
 `$results = $tmdb->fetchMovieData();`
