@@ -2,7 +2,7 @@
 You can use this class to get data from a specific person on TMDb API<br>
 
 ### Calling the class
-* @note id is always int
+* @note id is always int<br>
 `$tmdb = new \Tmdb\Person(3036);`
 
 ### Calling fetchPersonData()
