@@ -10,8 +10,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 
 ### Results
 
-@return array<br>
-     array()
+@return array
 >           [id]                                        int         TMDb id
 >           [imdbId]                                    string      IMDb id
 >           [wikidataId]                                string      wikidata id
