@@ -25,9 +25,7 @@ You can use those classes to get popular, upcoming, etc. on TMDb API<br>
 `$results = $tmdb->popular();`<br><br>
 
 ### Results
-
-@return array[]<br>
-     array()
+* @return array
 >           [id]                                        int         TMDb id
 >           [name/title]                                string      name/title
 >           [originalName/originalTitle]                string      original name/title
