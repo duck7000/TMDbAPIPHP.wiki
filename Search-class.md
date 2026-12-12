@@ -14,11 +14,12 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 
 ### Search parameters
 
-* $searchTerm   string input search string including double quotes<br>
-* $searchTypes  string input search type, if called without this parameter multi is used<br>
-                default: "multi" (search within all supported types)<br>
-* $includeAdult bool default: true, include adult results or not<br>
-* $searchTypes values:<br>
+* @parm string $searchTerm search string including double quotes
+* @parm string $searchTypes  string input search type, if called without this parameter multi is used
+                default: "multi" (search within all supported types)
+* @parm bool $includeAdult default: true, include adult results or not
+* @parm string $searchTypes
+>     possible values:
 >       tv
 >       movie
 >       person
@@ -28,9 +29,7 @@ Only $searchTerm is mandatory, other parameter is optional<br>
 >       multi
 
 ### Results
-
-@return Title[] array of Titles<br>
-     array[]
+* @return array
 >           [id]                string      imdbid from the found title
 >           [originalName]      string      originalTitle from the found title
 >           [name]              string      title from the found title
@@ -49,5 +48,4 @@ Convert imdbdId to tmdbId<br>
 `$results = $tmdb->imdbToTmdb($imdbId);`
 
 ### Results
-
-@return int|false int if found, false otherwise
+* @return int|false int if found, false otherwise
