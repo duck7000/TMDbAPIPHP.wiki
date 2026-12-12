@@ -21,9 +21,7 @@ favorite, lists, rated, watchlist or details<br>
 
 ### Results
 Difference in output for movie or tv
-
-@return array[]<br>
-     array()
+* @return array
 >           [id]                           int         TMDb id
 >           [name/title]                   string      name/title
 >           [username]                     string      name/title                   (only for details)
@@ -35,8 +33,7 @@ Difference in output for movie or tv
 >           [posterImgUrl]                 string      poster img url               (omitted for details)
 
 ### Results for lists()
-@return array[]<br>
-     array()
+* @return array
 >           [id]              int         list id
 >           [name]            string      list name
 >           [description]     string      list description
