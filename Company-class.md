@@ -13,13 +13,12 @@ You can use this class to get detailed info of a company based on a company Id<b
 * $tmdbId (string|int): input company Id (example found by Search class)<br>
 
 ### Results
-
-@return array<br>
+* @return array
 >           [id]               int         company id
 >           [name]             string      company name
 >           [description]      string      company description text
 >           [headquarters]     string      company headquarter location
->           [homepage] =>      string      company homepage url
+>           [homepage]         string      company homepage url
 >           [originCountry]    string      company origin country
 >           [parentCompany]    string      company parent company
->           [logoImgUrl] =>    string      company logo image url
+>           [logoImgUrl]       string      company logo image url
