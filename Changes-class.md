@@ -14,8 +14,6 @@ The id's itself are NOT changed, only the data connected to it<br>
 `$results = $tmdb->fetchPersonChanges();`<br><br>
 
 ### Results
-
-@return array[]<br>
-     array()
+* @return array
 >           [id]                           int         TMDb id
 >           [adult]                        boolean     adult title, true
