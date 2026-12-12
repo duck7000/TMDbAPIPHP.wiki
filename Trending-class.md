@@ -9,15 +9,14 @@ You can use this class to get trending movie, tv or person on TMDb API<br>
 `$results = $tmdb->trending("movie", "week");`<br>
 `$results = $tmdb->trending("all", "day");`
 
-### trending($type, $timeWindow) parameters
+### trending($type, $timeWindow)
 
-* $type (string): input trending type: movie, tv, person, all (default: all)<br>
-* $timeWindow (string): input time window: day, week (default: week)<br>
+###parameters
+* @param string $type input trending type: movie, tv, person, all (default: all)<br>
+* @param string $timeWindow input time window: day, week (default: week)<br>
 
 ### Results
-
-@return array[]<br>
-     array()
+* @return array
 >           [id]                                        int         TMDb id
 >           [name]                                      string      name
 >           [originalName]                              string      original name
