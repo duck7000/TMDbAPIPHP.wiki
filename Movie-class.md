@@ -9,8 +9,7 @@ You can use this class to get data from a specific movie on TMDb API<br>
 `$results = $tmdb->fetchMovieData();`
 
 ### Results
-
-@return array
+* @return array
 >           [id]                                        int         TMDb id
 >           [imdbId]                                    string      IMDb id
 >           [wikidataId]                                string      wikidata id
@@ -19,113 +18,113 @@ You can use this class to get data from a specific movie on TMDb API<br>
 >           [overview]                                  string      plotoutline
 >           [originalLanguage]                          string      original language
 >           [releaseDate]                               string      release date
->           [releaseDates] =>                           Array       release dates (incl certifications)
->               [0] => Array()
->                   [iso3166] => AR                     string      iso 3166_1 country code
->                   [countryName] => Germany            string      country name
->                   [releaseDates] =>                   Array       release dates info
->                       [0] => Array()
->                           [certification] => 13       string      certification
->                           [note] =>                   string      notes
->                           [type] => Theatrical        string      release type like theatrical
->                           [releaseDate] =>            string      release date (2007-01-14)
->                           [descriptors] =>            Array       descriptors? (always empty, no idea)
->                           [iso639] =>                 string      iso 639_1 language code
+>           [releaseDates]                              Array       release dates (incl certifications)
+>               [0] array
+>                   [iso3166]                           string      iso 3166_1 country code
+>                   [countryName]                       string      country name
+>                   [releaseDates]                      array       release dates info
+>                       [0] array
+>                           [certification]             string      certification
+>                           [note]                      string      notes
+>                           [type]                      string      release type like theatrical
+>                           [releaseDate]               string      release date (2007-01-14)
+>                           [descriptors]               array       descriptors? (always empty, no idea)
+>                           [iso639]                    string      iso 639_1 language code
 >           [runtime]                                   int         runtime in min
 >           [tagline]                                   string      tagline
->           [originCountry] =>                          Array       original countries
->               [0] => United States                    string      country name
->           [spokenLanguages] =>                        Array       spoken languages
->               [0] => Array()
->                   [iso639] => en
->                   [name] => English
->                   [englishName] => English
->           [genres] =>                                 Array       genres 
->               [0] => Array()
->                   [id] => 27                          int         genre Id
->                   [name] => Horror                    string      genre Name
->           [status] => Released                        string      like released or in_production
->           [adult] => true                             bool        adult content
->           [revenue] => 133000000                      int         total amount of income
->           [budget] => 25000000                        int         total amount of budget
->           [homepage] =>                               string      homepage url
->           [popularity] => 4.5258                      float       popularity rank
->           [voteCount] => 4698                         int         total vote count
->           [voteAverage] => 6.695                      float       average vote rating
->           [posterImgPath] =>                          string      poster image path url
->           [productionCompanies] =>                    Array       production companies
->               [0] => Array()
->                   [id] => 7405                        int         company Id
->                   [name] => Dimension                 string      company name
->                   [originCountry] => US               string      company origin country
->                   [logoImgPath] =>                    string      company logo image path url
->           [productionCountries] =>                    Array       production countries
->               [0] => Array()
->                   [iso3166] => US                     string      iso 3166 country notation
->                   [name] => USA                       string      full country name
->           [alternativeTitles] =>                      Array       alternative title names
->               [0] => Array()
->                   [iso3166] => US                     string      iso 3166 country notation
->                   [countryName] => Germany            string      country name
->                   [title] =>                          string      alternative title name
->                   [type] =>                           string      alternative title type (misspellings)
->           [images] =>                                 Array       images
->               [backdrops] =>                          Array       Includes all images
->                   [0] => Array()
->                       [imgPath] => US                 string      image url
->                       [height] =>                     int         image height
->                       [width] =>                      int         image width
->                       [aspectRatio] =>                float       image aspect ratio
->           [videos] =>                                 Array       video urls like trailer or featurette
->               [Trailer] => Array()
->                   [0] => Array()
->                       [tmdbVideoId] =>                int         TMDb video Id
->                       [name] => 1408                  string      video name
->                       [key] => lmB3FUVQ_28            string      video id (like youtube id)
->                       [site] => YouTube               string      video source website
->                       [size] => 1080                  int         video size like 720 or 1080
->                       [official] =>                   boolean     official video/trailer true or false
->           [keywords] =>                               Array       keywords
->               [0] => Array()
->                   [id] => 612                         int         keyword Id
->                   [name] => Hotel                     string      keyword Name
->           [recommendations] =>                        Array       Recommended titles
->               [0] => Array()
->                   [id] => 16996                       int         TMDb id
->                   [title] => 17 Again                 string      title name
->                   [originalTitle] => 17 Again         string      original name
->                   [releaseDate] => 2009-03-11         string      release date
->                   [voteAverage] => 6.313              float       average vote count
->                   [imgPath] =>                        string      poster image url
->           [cast] =>                                   Array       cast members
->               [0] => Array()
->                   [id] => 3036                        int         TMDb person id
->                   [name] => John Cusack               string      cast name
->                   [originalName] => John Cusack       string      cast original name
->                   [imgPath] =>                        string      cast image url
->                   [character] => Mike Enslin          string      cast character
->                   [castId] => 19                      int         cast id
->                   [creditId] =>                       string      cast credit id
->                   [order] =>                          int         cast order of appearance/importance?
->           [crew] =>                                   Array       crew like directing, writing
->               [directing] =>                          Array()     indexed by department camelCase
->                   [0] => Array()
->                       [id] => 29605                   int         TMDb person id
->                       [name] => Mikael Håfström       string      crew member name
->                       [originalName] =>               string      crew member original name
->                       [imgPath] =>                    string      crew member profile img url
->                       [creditId] =>                   string      crew member credit id
->                       [job] => Director               string      crew member job description
->           [watchProviders] =>                         Array       all watchproviders per country
->               [AE] =>                                 Array       iso 3166 country code
->                   [link] =>                           string      TMDb url with watchproviders
->                       [buy] => Array()
->                           [0] => Array()
->                               [providerId] => 3       int         watch provider id
->                               [providerName] =>       string      watch provider name like Google
->                               [imgLogoPath] =>        string      watch provider logo img url
->           [reviews] =>                                Array       Reviews written by users
->               [0] => Array()
->                   [id] => 58c21af2c3a36842de002d50    string      Review id?
->                   [author] => John Chard              string      review author
->                   [content] => Dolphin Sandwich.      string      review content
+>           [originCountry]                             array       original countries
+>               [0]                                     string      country name
+>           [spokenLanguages]                           array       spoken languages
+>               [0] array
+>                   [iso639]                            string
+>                   [name]                              string
+>                   [englishName]                       string
+>           [genres]                                    array       genres 
+>               [0] array
+>                   [id]                                int         genre Id
+>                   [name]                              string      genre Name
+>           [status]                                    string      like released or in_production
+>           [adult]                                     bool        adult content
+>           [revenue]                                   int         total amount of income
+>           [budget]                                    int         total amount of budget
+>           [homepage]                                  string      homepage url
+>           [popularity]                                float       popularity rank
+>           [voteCount]                                 int         total vote count
+>           [voteAverage]                               float       average vote rating
+>           [posterImgPath]                             string      poster image path url
+>           [productionCompanies]                       array       production companies
+>               [0] array
+>                   [id]                                int         company Id
+>                   [name]                              string      company name
+>                   [originCountry]                     string      company origin country
+>                   [logoImgPath]                       string      company logo image path url
+>           [productionCountries]                       array       production countries
+>               [0] array
+>                   [iso3166]                           string      iso 3166 country notation
+>                   [name]                              string      full country name
+>           [alternativeTitles]                         array       alternative title names
+>               [0] array
+>                   [iso3166]                           string      iso 3166 country notation
+>                   [countryName]                       string      country name
+>                   [title]                             string      alternative title name
+>                   [type]                              string      alternative title type (misspellings)
+>           [images]                                    array       images
+>               [backdrops]                             array       Includes all images
+>                   [0] array
+>                       [imgPath]                       string      image url
+>                       [height]                        int         image height
+>                       [width]                         int         image width
+>                       [aspectRatio]                   float       image aspect ratio
+>           [videos]                                    array       video urls like trailer or featurette
+>               [Trailer] array
+>                   [0] array
+>                       [tmdbVideoId]                   int         TMDb video Id
+>                       [name]                          string      video name
+>                       [key]                           string      video id (like youtube id)
+>                       [site]                          string      video source website
+>                       [size]                          int         video size like 720 or 1080
+>                       [official]                      boolean     official video/trailer true or false
+>           [keywords]                                  array       keywords
+>               [0] array
+>                   [id]                                int         keyword Id
+>                   [name]                              string      keyword Name
+>           [recommendations]                           array       Recommended titles
+>               [0] array
+>                   [id]                                int         TMDb id
+>                   [title]                             string      title name
+>                   [originalTitle]                     string      original name
+>                   [releaseDate]                       string      release date
+>                   [voteAverage]                       float       average vote count
+>                   [imgPath]                           string      poster image url
+>           [cast]                                      array       cast members
+>               [0] array
+>                   [id]                                int         TMDb person id
+>                   [name]                              string      cast name
+>                   [originalName]                      string      cast original name
+>                   [imgPath]                           string      cast image url
+>                   [character]                         string      cast character
+>                   [castId]                            int         cast id
+>                   [creditId]                          string      cast credit id
+>                   [order]                             int         cast order of appearance/importance?
+>           [crew]                                      array       crew like directing, writing
+>               [directing]                             array       indexed by department camelCase
+>                   [0] array
+>                       [id]                            int         TMDb person id
+>                       [name]                          string      crew member name
+>                       [originalName]                  string      crew member original name
+>                       [imgPath]                       string      crew member profile img url
+>                       [creditId]                      string      crew member credit id
+>                       [job]                           string      crew member job description
+>           [watchProviders]                            array       all watchproviders per country
+>               [AE]                                    array       iso 3166 country code
+>                   [link]                              string      TMDb url with watchproviders
+>                       [buy] array
+>                           [0] array
+>                               [providerId]            int         watch provider id
+>                               [providerName]          string      watch provider name like Google
+>                               [imgLogoPath]           string      watch provider logo img url
+>           [reviews]                                   array       Reviews written by users
+>               [0] array
+>                   [id]                                string      Review id?
+>                   [author]                            string      review author
+>                   [content]                           string      review content
